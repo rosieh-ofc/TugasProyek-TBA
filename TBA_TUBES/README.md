@@ -1,9 +1,9 @@
 # Tugas Proyek TBA: Multi-DFA untuk Potongan Kode C++
 
 Anggota Kelompok:
-- [Nama] ([NIM])
-- [Nama] ([NIM])
-- [Nama] ([NIM])
+- Gusti Rayvierza Fatharani Rahman (108072500007)
+- Dinda Rizki Anindita (108072500005)
+- Muhammad Rozan Hamdani Zuhdi (108072530013)
 
 ## Menjalankan
 
@@ -16,6 +16,4 @@ Anggota Kelompok:
 | splitter.go | Splitter |
 | dfa.go | Multi-DFA |
 | main.go | Kode utama |
-| docs/Rancangan_DFA.pdf | Rancangan DFA per token |
-| docs/Hasil_Run.pdf | Contoh hasil run |
 | sample/ | Berkas input contoh |
